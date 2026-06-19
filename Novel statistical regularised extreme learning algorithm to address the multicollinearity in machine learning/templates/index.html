@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>ML Regression Dashboard</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+background:linear-gradient(120deg,#141e30,#243b55);
+color:white;
+}
+
+.card{
+border-radius:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container mt-5">
+
+<h2 class="text-center">Machine Learning Regression Dashboard</h2>
+
+<div class="card p-4 mt-4">
+
+<form action="/result" method="POST">
+
+<select name="dataset" class="form-control">
+
+<option value="boston">Boston Housing</option>
+<option value="auto_price">Auto Price</option>
+<option value="forest">Forest Fires</option>
+<option value="machine_cpu">Machine CPU</option>
+<option value="slump">Concrete Slump</option>
+<option value="fish">Fish Market</option>
+
+</select>
+
+<br>
+
+<button class="btn btn-success w-100">Run Analysis</button>
+
+</form>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

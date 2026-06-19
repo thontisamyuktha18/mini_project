@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Results</title>
+
+<script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2 class="mt-4">Model Results</h2>
+
+<h4>Best Model : {{best_model}}</h4>
+
+<div class="row mt-4">
+
+<div class="col-md-6">
+<div id="corr"></div>
+</div>
+
+<div class="col-md-6">
+<div id="model"></div>
+</div>
+
+</div>
+
+<div class="row mt-4">
+
+<div class="col-md-6">
+<div id="pred"></div>
+</div>
+
+<div class="col-md-6">
+<div id="err"></div>
+</div>
+
+</div>
+
+<div class="mt-4">
+
+<h4>Dataset Statistics</h4>
+
+{{stats | safe}}
+
+</div>
+
+<script>
+
+var corr={{corr|safe}}
+Plotly.newPlot("corr",corr.data,corr.layout)
+
+var pred={{pred|safe}}
+Plotly.newPlot("pred",pred.data,pred.layout)
+
+var err={{err|safe}}
+Plotly.newPlot("err",err.data,err.layout)
+
+var model={{model|safe}}
+Plotly.newPlot("model",model.data,model.layout)
+
+</script>
+
+</div>
+
+</body>
+
+</html>
